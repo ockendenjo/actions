@@ -30,10 +30,14 @@ jobs:
         working-directory: ${{ inputs.working_dir }}
         run: npm ci
 
-      - name: Run Prettier
+      - name: Run oxfmt
         working-directory: ${{ inputs.working_dir }}
-        run: npx prettier --check .
+        run: npx oxfmt --check .
 
       - name: Run knip
         working-directory: ${{ inputs.working_dir }}
         run: npx knip
+
+      - name: Run oxlint
+        working-directory: ${{ inputs.working_dir }}
+        run: npx oxlint --check .
