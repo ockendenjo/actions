@@ -40,4 +40,4 @@ jobs:
 
       - name: Run oxlint
         working-directory: ${{ inputs.working_dir }}
-        run: npx oxlint --check .
+        run: npx oxlint .
